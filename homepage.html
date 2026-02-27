@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Page</title>
+    <link rel="stylesheet" href="sample.css">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="top-header">
+        <div class="header-left">
+            <span>📞 +1 234 567 890</span>
+            <span>✉ info@example.com</span>
+        </div>
+
+        <div class="header-center">
+            <img src="Screenshot 2026-01-19 110633.png" alt="Logo">
+        </div>
+
+        <div class="header-right">
+            <button class="btn">Login</button>
+        </div>
+    </header>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+
+        <li class="dropdown">
+            <a href="#">Categories</a>
+            <ul class="dropdown-menu">
+                <li><a href="#">Tech</a></li>
+                <li><a href="#">Lifestyle</a></li>
+                <li><a href="#">Fashion</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    
+
+    <!-- SEARCH BAR -->
+    <div class="search-box">
+        <input type="text" placeholder="Search...">
+        <button>Search</button>
+    </div>
+</nav>
+
+
+    <!-- ===== MAIN LAYOUT ===== -->
+    <div class="container">
+
+        <!-- MAIN CONTENT -->
+        <main class="content">
+            <h1>Minimal Blog Article</h1>
+            <p class="date">Published on Jan 21, 2026</p>
+
+            <div class="image-row">
+                <div class="image-box"></div>
+                <div class="image-box"></div>
+            </div>
+
+            <p>
+                This is a simple blog page built using only HTML and CSS.
+                No JavaScript is used. The goal is to keep the layout clean,
+                readable, and beginner-friendly.
+            </p>
+
+            <button class="btn">Read More</button>
+        </main>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h3>Recent Posts</h3>
+            <ul>
+                <li>Post One</li>
+                <li>Post Two</li>
+                <li>Post Three</li>
+            </ul>
+
+            <h3>Categories</h3>
+            <ul>
+                <li>Tech</li>
+                <li>Design</li>
+                <li>AI</li>
+            </ul>
+        </aside>
+
+    </div>
+
+
+
+    <!-- ===== SECTION: TOP COMPANIES ===== -->
+<section class="company-section">
+    <h2>Top companies hiring now</h2>
+
+    <div class="company-row">
+        <div class="company-card">
+            <h4>MNCs</h4>
+            <p>2.1K+ actively hiring</p>
+            <div class="logo-row">
+                <span>Logo</span><span>Logo</span><span>Logo</span>
+            </div>
+        </div>
+
+        <div class="company-card">
+            <h4>Product</h4>
+            <p>1.2K+ actively hiring</p>
+            <div class="logo-row">
+                <span>Logo</span><span>Logo</span><span>Logo</span>
+            </div>
+        </div>
+
+        <div class="company-card">
+            <h4>Banking & Finance</h4>
+            <p>433 actively hiring</p>
+            <div class="logo-row">
+                <span>Logo</span><span>Logo</span><span>Logo</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SECTION: FEATURED COMPANIES ===== -->
+<section class="company-section">
+    <h2>Featured companies actively hiring</h2>
+
+    <div class="company-row">
+        <div class="featured-card">
+            <div class="company-logo"></div>
+            <h4>Reliance Industries</h4>
+            <p>⭐ 4.0 | 19.7K+ reviews</p>
+            <button class="btn">View jobs</button>
+        </div>
+
+        <div class="featured-card">
+            <div class="company-logo"></div>
+            <h4>Empower</h4>
+            <p>⭐ 4.0 | 553 reviews</p>
+            <button class="btn">View jobs</button>
+        </div>
+
+        <div class="featured-card">
+            <div class="company-logo"></div>
+            <h4>Infosys BPM</h4>
+            <p>⭐ 3.5 | 11.8K+ reviews</p>
+            <button class="btn">View jobs</button>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section class="contact-section">
+    <h2>Contact Us</h2>
+
+    <form class="contact-form">
+        <label for="name">Enter your name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Enter your email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="reason">Reason for Contact</label>
+        <select id="reason" name="reason" required>
+            <option value="">Select reason</option>
+            <option value="job">Job</option>
+            <option value="training">Training</option>
+        </select>
+
+        <label for="feedback">Give your feedback</label>
+        <textarea id="feedback" rows="5" required></textarea>
+
+        <button class="btn" type="submit">Submit</button>
+    </form>
+</section>
+
+<!-- ===== JOB SEARCH SECTION ===== -->
+<section class="job-search-section">
+    <h2>Search Jobs</h2>
+
+    <div class="job-search-form">
+        <input type="text" id="jobTitle" placeholder="Enter job title">
+        <input type="text" id="jobLocation" placeholder="Enter location">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="jobResults" class="job-results"></div>
+</section>
+
+
+<!-- ===== ADD JOB SECTION ===== -->
+<section class="add-job-section">
+    <h2>Add a New Job</h2>
+
+    <div class="add-job-form">
+        <input type="text" id="newTitle" placeholder="Job Title">
+        <input type="text" id="newCompany" placeholder="Company Name">
+        <input type="text" id="newLocation" placeholder="Location">
+        <button id="addJobBtn">Add Job</button>
+    </div>
+</section>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2026 Blog Page</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

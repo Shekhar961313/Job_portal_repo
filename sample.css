@@ -1,0 +1,290 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #1f2933;
+}
+
+/* HEADER */
+.top-header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 10px 20px;
+    background: #1f2933;
+    color: #f9fafb;
+    font-size: 13px;
+}
+
+.header-center img {
+    height: 40px;
+}
+
+.btn {
+    padding: 6px 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #1f2933;
+}
+
+/* SEARCH BAR */
+.search-box {
+    display: flex;
+}
+
+.search-box input {
+    padding: 6px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+}
+
+.search-box button {
+    padding: 6px 10px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* DROPDOWN */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    list-style: none;
+    padding: 0;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    padding: 10px 15px;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    max-width: 1100px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+.content {
+    flex: 3;
+}
+
+.sidebar {
+    flex: 1;
+    border-left: 1px solid #cbd5e1;
+    padding-left: 15px;
+}
+
+/* CONTENT */
+.date {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.image-row {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.image-box {
+    flex: 1;
+    height: 150px;
+    background: #e5e7eb;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #f1f5f9;
+    margin-top: 30px;
+    color: #475569;
+}
+
+/* COMPANY SECTIONS */
+.company-section {
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.company-section h2 {
+    margin-bottom: 20px;
+}
+
+/* TOP COMPANY CARDS */
+.company-row {
+    display: flex;
+    gap: 20px;
+}
+
+.company-card {
+    flex: 1;
+    border: 1px solid #e5e7eb;
+    padding: 15px;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.logo-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.logo-row span {
+    background: #f1f5f9;
+    padding: 10px;
+    font-size: 12px;
+    color: #475569;
+}
+
+/* FEATURED CARDS */
+.featured-card {
+    flex: 1;
+    border: 1px solid #e5e7eb;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    background: #ffffff;
+}
+
+.company-logo {
+    height: 60px;
+    background: #f1f5f9;
+    margin-bottom: 10px;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    max-width: 600px;
+    margin: 50px auto;
+}
+
+.contact-section h2 {
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin: 10px 0 5px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    margin-top: 15px;
+    width: fit-content;
+}
+
+/* JOB SEARCH SECTION */
+.job-search-section {
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+.job-search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.job-search-form input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+.job-search-form button {
+    padding: 8px 15px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.job-card {
+    border: 1px solid #e5e7eb;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background: #ffffff;
+}
+
+/* ADD JOB SECTION */
+.add-job-section {
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+.add-job-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.add-job-form input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+.add-job-form button {
+    padding: 8px 15px;
+    background: #16a34a;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
